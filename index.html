@@ -179,7 +179,7 @@
 
   <script>
 const photos = ['memory-01.jpeg','memory-02.jpeg','memory-03.jpeg','memory-04.jpeg','memory-05.jpeg','memory-06.jpeg','memory-07.jpeg'];
-    function showPhoto(i){document.getElementById('largePhoto').src='images/'+photos[i];document.getElementById('lightbox').classList.add('open');}
+    function showPhoto(i){document.getElementById('largePhoto').src=photos[i];document.getElementById('lightbox').classList.add('open');}
     function closePhoto(e){if(e.target.id==='lightbox'||e.target.classList.contains('close'))document.getElementById('lightbox').classList.remove('open');}
     document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('lightbox').classList.remove('open')});
     function hugMessage(){document.getElementById('hug').textContent='Sending you the warmest, longest hug. I wish I could give it to you in person. ♡';sprinkleHearts();}
